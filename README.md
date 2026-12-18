@@ -1,23 +1,26 @@
-# Jireh Lim — Portfolio starter
+# Jireh Lim — Personal Portfolio
 
-A minimalist, responsive personal portfolio starter for GitHub Pages.
+Welcome to my portfolio!
 
-## Files
-- `index.html` — page content and structure
-- `style.css` — layout, typography and responsive styling
-- `script.js` — small JavaScript enhancement
+I'm currently studying Data Analytics and AI at the National University of Singapore (NUS). I'm interested in exploring how data and technology can be used to understand real-world problems and develop meaningful solutions.
 
-## Publish with GitHub Pages
-1. Create a public repository named `YOUR-USERNAME.github.io`.
-2. Upload the contents of this folder to the repository root (not the enclosing folder).
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. Wait a few minutes and visit `https://YOUR-USERNAME.github.io`.
+This website is where I'll share some of the projects I'm working on, the skills I'm developing and a little more about myself.
 
-## Personalise before sharing
-- Check the name and biography in `index.html`.
-- Replace `YOUR-EMAIL@example.com` with your email address.
-- Replace the LinkedIn and GitHub links with your own profile URLs.
-- Edit the skills list so it only includes skills you can confidently demonstrate.
-- Update the project description as the project progresses.
+## What's Inside
+
+- **About Me** — A little about my background and interests.
+- **Projects** — A collection of my data analytics and programming projects.
+- **Skills** — The tools and technologies I'm learning and working with.
+- **Contact** — Where you can find and connect with me.
+
+## Built With
+
+- HTML
+- CSS
+- JavaScript
+
+## About This Website
+
+This portfolio is a work in progress. I'll continue updating it as I take on new projects, learn new skills and gain experience.
+
+Thanks for stopping by!
