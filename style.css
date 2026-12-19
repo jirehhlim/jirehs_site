@@ -256,8 +256,6 @@ h1 {
   grid-template-columns: 115px 1fr;
   gap: 25px;
   padding: 55px 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
 }
 
 .project-number {
