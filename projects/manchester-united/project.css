@@ -102,7 +102,15 @@ body {
 .resource-links a:hover {
   color: var(--accent);
 }
+.project-section ul {
+  color: var(--muted);
+  max-width: 750px;
+  padding-left: 22px;
+}
 
+.project-section li {
+  margin-bottom: 8px;
+}
 @media (max-width: 600px) {
   .project-header {
     padding: 20px;
