@@ -83,14 +83,57 @@
 </section>
 
     <section class="project-section">
-      <p class="eyebrow">03 / METHODOLOGY</p>
-      <h2>How I approached the analysis</h2>
+  <p class="eyebrow">03 / METHODOLOGY</p>
+  <h2>How I approached the analysis</h2>
 
-      <p>
-        Explain your datasets, data cleaning,
-        metrics and analytical methods.
-      </p>
-    </section>
+  <h3>Data</h3>
+  <ul>
+    <li>Five Premier League seasons, 2021/22 to 2025/26 (1,900 matches)</li>
+    <li>Kept the teams, goals, shots and shots on target</li>
+    <li>Dropped half-time scores, referees, fouls, corners and cards, as they weren't needed</li>
+  </ul>
+
+  <h3>Reformatting data</h3>
+  <ul>
+    <li>Rebuilt each match from every club's point of view, so each team gets its own row</li>
+    <li>Worked out points for each match: 3 for a win, 1 for a draw, 0 for a loss</li>
+    <li>Added the matches up into one row per team per season, giving 100 team-seasons to compare against</li>
+  </ul>
+
+  <h3>Estimating chances from shots</h3>
+  <ul>
+    <li>
+      The data has no expected goals (xG), so I built a simple estimate
+      <ul>
+        <li>Chances = shots × the league's goals per shot (about 0.11)</li>
+      </ul>
+    </li>
+    <li>Used the league-wide rate, not United's, so United's finishing doesn't get built into the estimate</li>
+    <li>Limitation: every shot counts equally, so a 30-yard effort is worth the same as a tap-in</li>
+  </ul>
+
+  <h3>Comparing United with the league</h3>
+  <ul>
+    <li><strong>Rank:</strong> United's position out of 20 teams in each season</li>
+    <li><strong>Goal gap:</strong> goals scored minus chances created (attack), and goals conceded minus chances allowed (defence)</li>
+    <li><strong>Z-scores:</strong> how far United were from the league average, compared with how much teams normally vary, to separate real outliers from normal ups and downs</li>
+  </ul>
+
+  <h3>Expected points</h3>
+  <ul>
+    <li>Regression model of season points on chances created and allowed per match</li>
+    <li>Trained on 19 clubs, tested on 1; repeated for all clubs</li>
+    <li>Typical miss of about 9.6 points, against 18.6 for guessing the league average</li>
+    <li>Expected points = what the model predicts from chances alone</li>
+    <li>Points gap = actual points minus expected points</li>
+  </ul>
+
+  <h3>Tools</h3>
+  <ul>
+    <li>Python (pandas, NumPy, statsmodels, matplotlib) for the analysis</li>
+    <li>Tableau for the visuals</li>
+  </ul>
+</section>
 
     <section class="project-section">
       <p class="eyebrow">04 / ANALYSIS</p>
