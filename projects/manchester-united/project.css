@@ -111,6 +111,18 @@ body {
 .project-section li {
   margin-bottom: 8px;
 }
+.project-section img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 18px 0 22px;
+  border: 1px solid var(--border);
+}
+
+.project-section p.how-to-read {
+  font-size: 0.9rem;
+}
+
 @media (max-width: 600px) {
   .project-header {
     padding: 20px;
