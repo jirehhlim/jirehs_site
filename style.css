@@ -1,4 +1,3 @@
-
 /* =========================================
    THEME
 ========================================= */
@@ -152,7 +151,9 @@ h1 {
 .hero-actions {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 28px;
+  row-gap: 14px;
   margin-top: 20px;
 }
 
@@ -390,6 +391,19 @@ h1 {
   justify-content: space-between;
   color: #92989e;
   font-size: .76rem;
+}
+
+/* Project card that isn't a link */
+
+.project-item-static:hover .project-details h3 {
+  color: inherit;
+}
+
+/* "still learning" tags */
+
+.skill-note {
+  color: var(--muted);
+  font-size: .8rem;
 }
 
 /* =========================================
